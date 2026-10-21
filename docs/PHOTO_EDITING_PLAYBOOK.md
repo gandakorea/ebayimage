@@ -1,3 +1,11 @@
+## 최신 선택 디자인 v3: 작은 태극 물결 띠 — 2026-10-21
+
+이 절은 아래 과거 v1/v2 및 하단 띠 중단 규칙보다 우선한다. 사용자 선택은 검은 괘 추가 전 작은 태극 문양 시안이다. **미국 gandakorea / EBAY_US 메인사진(순번0)에만** 고정 `assets/branding/gandakorea/us-main-taegeuk-v3.png`를 적용한다. 호주 sihooshop 전 장과 미국 추가사진에는 적용하지 않는다.
+
+프로젝트 `/Users/gandakorea/Documents/ebay/docs/US_MAIN_TAEGEUK_V3.md`를 반드시 읽는다. 제품·박스·라벨은 실제 원본 픽셀을 보존하고 선택 시안의 제품 영역을 재사용하거나 AI로 다시 그리지 않는다. 하단 자산은 1000×250px이며 1000×1000 사진의 (0,750)에 고정 합성한다. 선택 디자인의 글씨·로고·태극·OEM 배지·곡선·높이를 바꾸지 않는다. 제품/라벨이 합성 영역에 있으면 덮지 않고 원본 배치를 검토한다. 중앙 워터마크 폭264px·중심(500,500)은 유지한다.
+
+사진 마무리 후 `tools/apply_us_main_branding.py`에 seller/marketplace/photo-index를 명시하여 별도 US-main-taegeuk-v3 경로에 저장·검수한다. 원본·이전 결과를 덮어쓰지 않는다. US 메인 경로·SHA만 등록 패키지에 연결하고 AU 및 추가사진 배열은 유지한다. 기존 게시물 자동 교체·배포·push는 이 규칙으로 승인하지 않는다.
+
 ## 미국 메인사진 하단 띠·흰 공간 90% — 2026-10-21 사용자 확정
 
 - 미국 `gandakorea` / `EBAY_US` **메인사진(순번0)에만** `gandakorea+태극기`와 `SHIPPED FROM SOUTH KOREA` 하단 띠를 적용한다. 미국 추가사진과 호주 `sihooshop` 전 장에는 적용하지 않는다.

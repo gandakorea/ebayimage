@@ -1,0 +1,25 @@
+{
+  "version": "taegeuk-v3",
+  "approved": "2026-10-21",
+  "asset": "assets/branding/gandakorea/us-main-taegeuk-v3.png",
+  "sha256": "7b2f1d62fb722508007d3cfa9b3650b6fab7dd24cb56df070ef7792be9d3b43e",
+  "source_sha256": "d7b898eefba19b0ca6c354bdd6af101b9b5a17c406f8d65289fe6f4749f6223b",
+  "source_library_id": "libfile_537635357f3c81918e11151027972643",
+  "source_size": [
+    1254,
+    1254
+  ],
+  "extraction": "Lanczos 1000x1000 then crop (0,750,1000,1000); product area discarded",
+  "rect": [
+    0,
+    750,
+    1000,
+    250
+  ],
+  "seller": "gandakorea",
+  "marketplace": "EBAY_US",
+  "photoIndex": 0,
+  "footer": true,
+  "badgeIncluded": true,
+  "added_black_trigrams": false
+}
