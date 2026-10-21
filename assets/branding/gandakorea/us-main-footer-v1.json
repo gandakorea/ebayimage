@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "approvedOn": "2026-10-21",
+  "market": "EBAY_US",
+  "seller": "gandakorea",
+  "photoIndex": 0,
+  "canvas": [
+    1000,
+    1000
+  ],
+  "footerRect": [
+    0,
+    900,
+    1000,
+    100
+  ],
+  "whiteArea": [
+    0,
+    0,
+    1000,
+    900
+  ],
+  "maxSubjectSize": [
+    900,
+    810
+  ],
+  "whiteAreaOccupancy": 0.9,
+  "subjectCenter": [
+    500,
+    450
+  ],
+  "watermarkCenter": [
+    500,
+    500
+  ],
+  "watermarkWidth": 264,
+  "asset": "us-main-footer-v1.png",
+  "sha256": "ec26529216ea31b6f45d91d2c8c28044eb07a6264b8b735c5621c5b6f27098f3",
+  "design": "gandakorea + Taegeukgi; KOREAN AUTO PARTS; SHIPPED FROM SOUTH KOREA; vivid blue/mint/coral waves",
+  "exclude": [
+    "EBAY_AU all photos",
+    "EBAY_US photoIndex>=1"
+  ],
+  "provenance": "Footer only extracted from user-approved flag preview; no product pixels included."
+}
